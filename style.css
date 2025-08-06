@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+header {
+    background-color: #101220;
+    height: 900px;
+}
+
+
+nav {
+    display: flex;
+    height: 64px;
+}
+
+
+.nav-box {
+    display: flex;
+    padding-top: 20px;
+}
+
+
+.nav-box h1 {
+    margin-left: 40px;
+    color: #FFFFFF;
+}
+
+
+.dropdown {
+    width: 100px;
+    position: relative;
+}
+
+
+.dropdown-btn {
+    font-weight: 400;
+    font-size: 18px;
+    color: white;
+    margin-left: 30px;
+    margin-top: 5px;
+    display: flex;
+}
+
+
+.dropdown-btn img {
+    margin-top: -5px;
+}
+
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #232028;
+    box-shadow: 0px 0px 11px 0px #FFFFFF;
+    width: 100px;
+    z-index: 10;
+    border-radius: 10px;
+    color: #FFFFFF;
+    height: 111px;
+    margin-left: 50px;
+}
+
+
+.option {
+    cursor: pointer;
+    font-size: 10px;
+    font-weight: 600;
+    border-radius: 10px;
+    width: 88px;
+    height: 20px;
+    line-height: 20px;
+    text-align: center;
+    margin-left: 4px;
+    margin-top: 15px;
+}
+
+
+.dropdown-content .option:hover {
+    color: black;
+    background-color: #BFAFF2;
+}
+
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+.nav-registration {
+    display: flex;
+    margin-left: 750px;
+}
+
+
+.nav-registration h1 {
+    margin-top: 24px;
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+
+.nav-registration button {
+    width: 175px;
+    height: 50px;
+    background-color: #BFAFF2;
+    border-radius: 15px;
+    text-align: center;
+    line-height: 50px;
+    border: none;
+    margin-top: 13px;
+    margin-left: 24px;
+}
+
+
+
+.card {
+    width: 325px;
+    height: 530px;
+    margin-left: 40px;
+    margin-top: 117px;
+    text-align: center;
+
+}
+
+
+.card img {
+    position: relative;
+}
+
+
+.card-text {
+    background-color: #232028;
+    border-radius: 32px;
+    width: 325px;
+    height: 240px;
+    padding-top: 60px;
+}
+
+
+.section {
+    display: flex;
+}
+
+
+footer {
+    display: flex;
+    gap: 650px;
+    height: 64px;
+    margin-top: 120px;
+    font-weight: 600;
+    font-size: 16px;
+    padding-left: 40px;
+    color: #FFFFFF;
+}
+
+
+.footer-text {
+    display: flex;
+    gap: 40px;
+    font-weight: 400;
+    font-size: 10px;
+    margin-top: 15px;
+    margin-left: 100px;
+}
